@@ -1,0 +1,33 @@
+@font-face {
+  font-family: 'Mekorot-Vilna';
+  src: url('/fonts/Mekorot-Vilna.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+/* משתני עיצוב לכל המערכת. לשינוי צבעים או גופנים - לערוך כאן בלבד, וכל המסכים יתעדכנו. */
+:root {
+  /* צבעי הלוגו: כחול כהה (ראשי) וזהב (הדגשות), ורקע קרם. */
+  --navy: #1f3248;
+  --navy-2: #2d4766;
+  --gold: #b49b57;
+  --gold-deep: #96803f;
+  --gold-soft: #e3d6a8;
+  --cream: #f8f5ec;
+  --paper: #fffdf8;
+  /* צבע טקסט, טקסט משני, קווי מתאר. */
+  --ink: #1c2b3d;
+  --muted: #6d7889;
+  --line: #e7e0cb;
+  /* צבעי הודעות: שגיאה והצלחה. */
+  --danger: #a4372f;
+  --ok: #2f6b4f;
+  /* גופנים: --serif לכותרות ולשעות, --sans לטקסט. (להחלפת גופן צריך גם לייבא אותו ב-main.jsx) */
+
+  --serif: "Mekorot-Vilna", "Frank Ruhl Libre", "David", "Times New Roman", serif;
+  --sans: "Heebo", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body { font-family: var(--sans); color: var(--ink); background: var(--cream); }
+a { color: var(--navy-2); }

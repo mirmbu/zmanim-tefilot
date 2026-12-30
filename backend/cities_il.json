@@ -1,0 +1,2157 @@
+[
+ {
+  "geonameid": 281184,
+  "en": "Jerusalem",
+  "he": "ירושלים"
+ },
+ {
+  "geonameid": 293397,
+  "en": "Tel Aviv",
+  "he": "תל אביב-יפו"
+ },
+ {
+  "geonameid": 7498240,
+  "en": "West Jerusalem",
+  "he": "מערב ירושלים"
+ },
+ {
+  "geonameid": 294801,
+  "en": "Haifa",
+  "he": "חיפה"
+ },
+ {
+  "geonameid": 293918,
+  "en": "Petaẖ Tiqva",
+  "he": "פתח תקווה"
+ },
+ {
+  "geonameid": 293703,
+  "en": "Rishon LeTsiyyon",
+  "he": "ראשון לציון"
+ },
+ {
+  "geonameid": 295514,
+  "en": "Bnei Brak",
+  "he": "בני ברק"
+ },
+ {
+  "geonameid": 295629,
+  "en": "Ashdod",
+  "he": "אשדוד"
+ },
+ {
+  "geonameid": 294071,
+  "en": "Netanya",
+  "he": "נתניה"
+ },
+ {
+  "geonameid": 294751,
+  "en": "H̱olon",
+  "he": "חולון"
+ },
+ {
+  "geonameid": 295530,
+  "en": "Beersheba",
+  "he": "באר שבע"
+ },
+ {
+  "geonameid": 295432,
+  "en": "Bet Shemesh",
+  "he": "בית שמש"
+ },
+ {
+  "geonameid": 293788,
+  "en": "Ramat Gan",
+  "he": "רמת גן"
+ },
+ {
+  "geonameid": 293725,
+  "en": "Reẖovot",
+  "he": "רחובות"
+ },
+ {
+  "geonameid": 295620,
+  "en": "Ashkelon",
+  "he": "אשקלון"
+ },
+ {
+  "geonameid": 295548,
+  "en": "Bat Yam",
+  "he": "בת ים"
+ },
+ {
+  "geonameid": 294778,
+  "en": "Herzliya",
+  "he": "הרצליה"
+ },
+ {
+  "geonameid": 294946,
+  "en": "Hadera",
+  "he": "חדרה"
+ },
+ {
+  "geonameid": 293253,
+  "en": "Jaffa",
+  "he": "יפו"
+ },
+ {
+  "geonameid": 294514,
+  "en": "Kfar Saba",
+  "he": "כפר סבא"
+ },
+ {
+  "geonameid": 294421,
+  "en": "Lod",
+  "he": "לוד"
+ },
+ {
+  "geonameid": 282926,
+  "en": "Modi‘in Makkabbim Re‘ut",
+  "he": "מודיעין"
+ },
+ {
+  "geonameid": 8199378,
+  "en": "Modiin Ilit",
+  "he": "מודיעין עילית"
+ },
+ {
+  "geonameid": 293807,
+  "en": "Ra'anana",
+  "he": "רעננה"
+ },
+ {
+  "geonameid": 293690,
+  "en": "Rosh Ha‘Ayin",
+  "he": "ראש העין"
+ },
+ {
+  "geonameid": 8184212,
+  "en": "Rahat",
+  "he": "רהת"
+ },
+ {
+  "geonameid": 294098,
+  "en": "Nazareth",
+  "he": "נצרת"
+ },
+ {
+  "geonameid": 293768,
+  "en": "Ramla",
+  "he": "רמלה"
+ },
+ {
+  "geonameid": 293842,
+  "en": "Kiryat Gat",
+  "he": "קריית גת"
+ },
+ {
+  "geonameid": 294117,
+  "en": "Nahariyya",
+  "he": "‏נהריה"
+ },
+ {
+  "geonameid": 294760,
+  "en": "Hod HaSharon",
+  "he": "הוד השרון"
+ },
+ {
+  "geonameid": 295740,
+  "en": "Afula",
+  "he": "עפולה"
+ },
+ {
+  "geonameid": 293845,
+  "en": "Qiryat Ata",
+  "he": "קריית אתא"
+ },
+ {
+  "geonameid": 294999,
+  "en": "Givatayim",
+  "he": "גבעתיים"
+ },
+ {
+  "geonameid": 293286,
+  "en": "Umm el Faḥm",
+  "he": "Umm el Faḥm"
+ },
+ {
+  "geonameid": 293222,
+  "en": "Yavné",
+  "he": "יבנה"
+ },
+ {
+  "geonameid": 294068,
+  "en": "Netivot",
+  "he": "נתיבות"
+ },
+ {
+  "geonameid": 295277,
+  "en": "Eilat",
+  "he": "אילת"
+ },
+ {
+  "geonameid": 295721,
+  "en": "Acre",
+  "he": "עכו"
+ },
+ {
+  "geonameid": 293322,
+  "en": "Tiberias",
+  "he": "טבריה"
+ },
+ {
+  "geonameid": 293831,
+  "en": "Qiryat Motsqin",
+  "he": "קריית מוצקין"
+ },
+ {
+  "geonameid": 8428480,
+  "en": "El‘ad",
+  "he": "El‘ad"
+ },
+ {
+  "geonameid": 294074,
+  "en": "Ness Ziona",
+  "he": "נס ציונה"
+ },
+ {
+  "geonameid": 293783,
+  "en": "Ramat HaSharon",
+  "he": "רמת השרון"
+ },
+ {
+  "geonameid": 294577,
+  "en": "Karmi’el",
+  "he": "כרמיאל"
+ },
+ {
+  "geonameid": 293844,
+  "en": "Qiryat Bialik",
+  "he": "קריית ביאליק"
+ },
+ {
+  "geonameid": 295130,
+  "en": "Eṭ Ṭaiyiba",
+  "he": "Eṭ Ṭaiyiba"
+ },
+ {
+  "geonameid": 293943,
+  "en": "Pardés H̱anna Karkur",
+  "he": "פרדס חנה כרכור"
+ },
+ {
+  "geonameid": 294097,
+  "en": "Naẕerat ‘Illit",
+  "he": "נוף הגליל"
+ },
+ {
+  "geonameid": 12031840,
+  "en": "Kiryat Ono",
+  "he": "קרית אונו"
+ },
+ {
+  "geonameid": 293539,
+  "en": "Shefar‘am",
+  "he": "שפרעם"
+ },
+ {
+  "geonameid": 293822,
+  "en": "Qiryat Yam",
+  "he": "קריית ים"
+ },
+ {
+  "geonameid": 293962,
+  "en": "Or Yehuda",
+  "he": "אור יהודה"
+ },
+ {
+  "geonameid": 293992,
+  "en": "Ofaqim",
+  "he": "אופקים"
+ },
+ {
+  "geonameid": 295328,
+  "en": "Dimona",
+  "he": "דימונה"
+ },
+ {
+  "geonameid": 293100,
+  "en": "Safed",
+  "he": "צפת"
+ },
+ {
+  "geonameid": 295525,
+  "en": "Be’er Ya‘aqov",
+  "he": "באר יעקב"
+ },
+ {
+  "geonameid": 293619,
+  "en": "Sderot",
+  "he": "שדרות"
+ },
+ {
+  "geonameid": 293426,
+  "en": "Tamra",
+  "he": "תמרה"
+ },
+ {
+  "geonameid": 293655,
+  "en": "Sakhnīn",
+  "he": "סח’נין"
+ },
+ {
+  "geonameid": 293308,
+  "en": "Tirat Karmel",
+  "he": "טירת כרמל"
+ },
+ {
+  "geonameid": 295064,
+  "en": "Gedera",
+  "he": "גדרה"
+ },
+ {
+  "geonameid": 295571,
+  "en": "Bāqa el Gharbīya",
+  "he": "Bāqa el Gharbiyya"
+ },
+ {
+  "geonameid": 294492,
+  "en": "Kfar Yona",
+  "he": "כפר יונה"
+ },
+ {
+  "geonameid": 295657,
+  "en": "Arad",
+  "he": "ערד"
+ },
+ {
+  "geonameid": 294981,
+  "en": "Giv'at Shmuel",
+  "he": "גבעת שמואל"
+ },
+ {
+  "geonameid": 10227184,
+  "en": "Yehud-Monosson",
+  "he": null
+ },
+ {
+  "geonameid": 294210,
+  "en": "Migdal Ha‘Emeq",
+  "he": "מגדל העמק"
+ },
+ {
+  "geonameid": 294604,
+  "en": "Kafr Qāsim",
+  "he": "כפר קסם"
+ },
+ {
+  "geonameid": 293835,
+  "en": "Qiryat Mal’akhi",
+  "he": "קריית מלאכי"
+ },
+ {
+  "geonameid": 295127,
+  "en": "Eṭ Ṭīra",
+  "he": "א טירה"
+ },
+ {
+  "geonameid": 294245,
+  "en": "Mevasseret Tsiyyon",
+  "he": "מבשרת ציון"
+ },
+ {
+  "geonameid": 293969,
+  "en": "Or Akiva",
+  "he": "Or ‘Aqiva"
+ },
+ {
+  "geonameid": 293207,
+  "en": "Yehud Monosson",
+  "he": "יהוד"
+ },
+ {
+  "geonameid": 295089,
+  "en": "Ganei Tikva",
+  "he": "גני תקווה"
+ },
+ {
+  "geonameid": 295080,
+  "en": "Gan Yavne",
+  "he": "גן יבנה"
+ },
+ {
+  "geonameid": 293837,
+  "en": "Qiryat HaYovel",
+  "he": null
+ },
+ {
+  "geonameid": 295365,
+  "en": "Daliyat al Karmel",
+  "he": "דלית אל כרמל"
+ },
+ {
+  "geonameid": 293153,
+  "en": "Yoqne‘am ‘Illit",
+  "he": "יָקְנְעָם עילית"
+ },
+ {
+  "geonameid": 295655,
+  "en": "‘Ara-‘Ar‘ara",
+  "he": "‘Ar‘ara"
+ },
+ {
+  "geonameid": 8310136,
+  "en": "Tel Sheva‘",
+  "he": "תל שבע"
+ },
+ {
+  "geonameid": 293825,
+  "en": "Qiryat Shmona",
+  "he": "קריית שמונה"
+ },
+ {
+  "geonameid": 293067,
+  "en": "Zikhron Ya‘aqov",
+  "he": "זכרון יעקב"
+ },
+ {
+  "geonameid": 8428283,
+  "en": "Shoham",
+  "he": "שהם"
+ },
+ {
+  "geonameid": 294387,
+  "en": "Maghār",
+  "he": "Maghār"
+ },
+ {
+  "geonameid": 293420,
+  "en": "maalot Tarshīhā",
+  "he": "מעלות תרשיחא"
+ },
+ {
+  "geonameid": 8374209,
+  "en": "H̱ura",
+  "he": "חורה"
+ },
+ {
+  "geonameid": 294078,
+  "en": "Nesher",
+  "he": "נשר"
+ },
+ {
+  "geonameid": 294610,
+  "en": "Kafr Kannā",
+  "he": "Kafr Kannā"
+ },
+ {
+  "geonameid": 11524864,
+  "en": "Kadima Zoran",
+  "he": "קדימה צורן"
+ },
+ {
+  "geonameid": 294608,
+  "en": "Kafr Mandā",
+  "he": "כפר מנדא"
+ },
+ {
+  "geonameid": 8374203,
+  "en": "‘Ar‘ara BaNegev",
+  "he": "ערערה בנגב"
+ },
+ {
+  "geonameid": 8374220,
+  "en": "Kuseifa",
+  "he": "כסיפה"
+ },
+ {
+  "geonameid": 294605,
+  "en": "Kafr Qari‘",
+  "he": "Kafr Qari‘"
+ },
+ {
+  "geonameid": 295174,
+  "en": "Ar Rayna",
+  "he": "א רינה"
+ },
+ {
+  "geonameid": 8199394,
+  "en": "Ariel",
+  "he": "אריאל"
+ },
+ {
+  "geonameid": 295435,
+  "en": "Bet She’an",
+  "he": "בית שאן"
+ },
+ {
+  "geonameid": 294622,
+  "en": "Judeida Makr",
+  "he": "ג’דידה מכר"
+ },
+ {
+  "geonameid": 8184241,
+  "en": "Laqiyya",
+  "he": "לקיה"
+ },
+ {
+  "geonameid": 293823,
+  "en": "Qiryat Tiv‘on",
+  "he": "קרית טבעון"
+ },
+ {
+  "geonameid": 293254,
+  "en": "Yāfā",
+  "he": "יפא"
+ },
+ {
+  "geonameid": 293181,
+  "en": "Yirkā",
+  "he": "Yirkā"
+ },
+ {
+  "geonameid": 293896,
+  "en": "Qalansuwa",
+  "he": "קלנסוה"
+ },
+ {
+  "geonameid": 8184332,
+  "en": "Segev Shalom",
+  "he": "שגב שלום"
+ },
+ {
+  "geonameid": 294303,
+  "en": "Mazkeret Batya",
+  "he": "מזכרת בתיה"
+ },
+ {
+  "geonameid": 12156557,
+  "en": "Binyamina-Giv'at Ada",
+  "he": "בנימינה-גבעת עדה"
+ },
+ {
+  "geonameid": 294626,
+  "en": "Jisr ez Zarqā",
+  "he": "ג’סר א זרקא"
+ },
+ {
+  "geonameid": 295410,
+  "en": "Binyamina-Giv‘at ‘Ada",
+  "he": "בנימינה"
+ },
+ {
+  "geonameid": 281187,
+  "en": "Giv`at H̱ananya",
+  "he": "אבו תור"
+ },
+ {
+  "geonameid": 11979755,
+  "en": "Maale Iron",
+  "he": "מעלה עירון"
+ },
+ {
+  "geonameid": 294373,
+  "en": "Majd el Kurūm",
+  "he": "מג’ד אל-כרום"
+ },
+ {
+  "geonameid": 295122,
+  "en": "Even Yehuda",
+  "he": "אבן יהודה"
+ },
+ {
+  "geonameid": 293721,
+  "en": "Rekhasim",
+  "he": "רכסים"
+ },
+ {
+  "geonameid": 294658,
+  "en": "Iksāl",
+  "he": "Iksāl"
+ },
+ {
+  "geonameid": 293354,
+  "en": "Tel Mond",
+  "he": "תל מונד"
+ },
+ {
+  "geonameid": 295765,
+  "en": "Abū Sinān",
+  "he": "Abū Sinān"
+ },
+ {
+  "geonameid": 295285,
+  "en": "‘Ein Māhil",
+  "he": "‘Ein Māhil"
+ },
+ {
+  "geonameid": 294114,
+  "en": "Naḥf",
+  "he": "נחף"
+ },
+ {
+  "geonameid": 294663,
+  "en": "I‘billīn",
+  "he": "אעבלין"
+ },
+ {
+  "geonameid": 295269,
+  "en": "Furaydis",
+  "he": "אל פרידיס"
+ },
+ {
+  "geonameid": 294642,
+  "en": "‘Isfiyā",
+  "he": "עספיא"
+ },
+ {
+  "geonameid": 295584,
+  "en": "Azor",
+  "he": "אזור"
+ },
+ {
+  "geonameid": 295341,
+  "en": "Deir el Asad",
+  "he": "דיר אל-אסד"
+ },
+ {
+  "geonameid": 294615,
+  "en": "Kābūl",
+  "he": "כבול"
+ },
+ {
+  "geonameid": 294630,
+  "en": "Jatt",
+  "he": "ג’ת"
+ },
+ {
+  "geonameid": 295523,
+  "en": "Beit Jann",
+  "he": "בית ג’ן"
+ },
+ {
+  "geonameid": 293203,
+  "en": "Yeroẖam",
+  "he": "ירוחם"
+ },
+ {
+  "geonameid": 295613,
+  "en": "Atlit",
+  "he": "עתלית"
+ },
+ {
+  "geonameid": 294552,
+  "en": "Qiryat ‘Eqron",
+  "he": "קרית עקרון"
+ },
+ {
+  "geonameid": 167444,
+  "en": "Majdal Shams",
+  "he": "מגדל שמס"
+ },
+ {
+  "geonameid": 294809,
+  "en": "H̱atsor HaGlilit",
+  "he": "חצור הגלילית"
+ },
+ {
+  "geonameid": 295339,
+  "en": "Deir Ḥannā",
+  "he": "Deir Ḥannā"
+ },
+ {
+  "geonameid": 294600,
+  "en": "Kfar Yasif",
+  "he": "כַּפְר יָסִיף"
+ },
+ {
+  "geonameid": 294634,
+  "en": "Jaljūlya",
+  "he": "ג’לג’וליה"
+ },
+ {
+  "geonameid": 8478264,
+  "en": "Herzliya Pituah",
+  "he": null
+ },
+ {
+  "geonameid": 12156812,
+  "en": "Basma",
+  "he": "בסמה"
+ },
+ {
+  "geonameid": 11979636,
+  "en": "Bu'ayna-Nujaydat",
+  "he": "בועיינה-נוג'ידאת"
+ },
+ {
+  "geonameid": 8264669,
+  "en": "Zarzir",
+  "he": "זרזיר"
+ },
+ {
+  "geonameid": 294654,
+  "en": "‘Ilūṭ",
+  "he": "‘Illut"
+ },
+ {
+  "geonameid": 295772,
+  "en": "Abū Ghaush",
+  "he": "אבו גוש"
+ },
+ {
+  "geonameid": 11979665,
+  "en": "Kisra - Sume'a",
+  "he": "כסרא סומיע"
+ },
+ {
+  "geonameid": 295411,
+  "en": "Al-Bi‘na",
+  "he": "בענה"
+ },
+ {
+  "geonameid": 8141161,
+  "en": "Kokhav Ya’ir",
+  "he": "כוכב יאיר-צור יגאל"
+ },
+ {
+  "geonameid": 8062538,
+  "en": "Meitar",
+  "he": "מֵיתָר"
+ },
+ {
+  "geonameid": 293793,
+  "en": "Rama",
+  "he": "רמה"
+ },
+ {
+  "geonameid": 295370,
+  "en": "Dabbūrīya",
+  "he": "Dabbūrīya"
+ },
+ {
+  "geonameid": 295553,
+  "en": "Basmat Ṭab‘ūn",
+  "he": "Basmat Tab‘un"
+ },
+ {
+  "geonameid": 293522,
+  "en": "Shlomi",
+  "he": "שלומי"
+ },
+ {
+  "geonameid": 293942,
+  "en": "Pardesiya",
+  "he": "פרדסיה"
+ },
+ {
+  "geonameid": 293773,
+  "en": "Ramat Yishay",
+  "he": "רמת ישי"
+ },
+ {
+  "geonameid": 295380,
+  "en": "Bu‘eina",
+  "he": "Bu‘eina"
+ },
+ {
+  "geonameid": 293821,
+  "en": "Qiryat Ye‘arim",
+  "he": "קרית יערים"
+ },
+ {
+  "geonameid": 293595,
+  "en": "Sha‘ab",
+  "he": "Sha‘av"
+ },
+ {
+  "geonameid": 8141842,
+  "en": "H̱arish",
+  "he": "חריש"
+ },
+ {
+  "geonameid": 293982,
+  "en": "‘Omer",
+  "he": "עומר"
+ },
+ {
+  "geonameid": 293298,
+  "en": "Tūbā Zangarīya",
+  "he": "Tūbā Zangarīya"
+ },
+ {
+  "geonameid": 443093,
+  "en": "Katzrin",
+  "he": "קצרין"
+ },
+ {
+  "geonameid": 295404,
+  "en": "Bīr el Maksūr",
+  "he": "ביר אל מכסור"
+ },
+ {
+  "geonameid": 295475,
+  "en": "Bet Dagan",
+  "he": "בית דגן"
+ },
+ {
+  "geonameid": 8142386,
+  "en": "Zemer",
+  "he": "זמר"
+ },
+ {
+  "geonameid": 294666,
+  "en": "Ḥurfeish",
+  "he": "Ḥurfeish"
+ },
+ {
+  "geonameid": 11979655,
+  "en": "Yanuah Jat",
+  "he": "ינוח ג'ת"
+ },
+ {
+  "geonameid": 12156671,
+  "en": "Yanuh-Jat",
+  "he": "יאנוח-ג'ת"
+ },
+ {
+  "geonameid": 294545,
+  "en": "Kfar H̱abad",
+  "he": "כפר חב’’ד"
+ },
+ {
+  "geonameid": 295515,
+  "en": "Bnei Ayish",
+  "he": "בני עייש"
+ },
+ {
+  "geonameid": 294620,
+  "en": "Jūlis",
+  "he": "ג’ולס"
+ },
+ {
+  "geonameid": 6693244,
+  "en": "Lehavim",
+  "he": "להבים"
+ },
+ {
+  "geonameid": 295379,
+  "en": "Buqei‘a",
+  "he": "Buqei‘a"
+ },
+ {
+  "geonameid": 11979772,
+  "en": "Tsur Itshak",
+  "he": "צור יצחק"
+ },
+ {
+  "geonameid": 8199392,
+  "en": "Talmon",
+  "he": "טלמון"
+ },
+ {
+  "geonameid": 12156807,
+  "en": "Shibli–Umm al-Ghanam",
+  "he": "שבלי - אום אל-גנם"
+ },
+ {
+  "geonameid": 295291,
+  "en": "‘Eilabun",
+  "he": "‘Eilabun"
+ },
+ {
+  "geonameid": 294166,
+  "en": "Mitzpe Ramon",
+  "he": "מצפה רמון"
+ },
+ {
+  "geonameid": 12156436,
+  "en": "Bir Hadaj",
+  "he": "ביר הדאג'"
+ },
+ {
+  "geonameid": 12156432,
+  "en": "AlSayid Tribe",
+  "he": "אל סייד"
+ },
+ {
+  "geonameid": 386445,
+  "en": "Kfar Vradim",
+  "he": "כפר ורדים"
+ },
+ {
+  "geonameid": 8265524,
+  "en": "Ka‘abiyya-Tabbash-H̱ajajra",
+  "he": "Ka‘abiyya"
+ },
+ {
+  "geonameid": 7117228,
+  "en": "Caesarea",
+  "he": "קיסריה"
+ },
+ {
+  "geonameid": 8141252,
+  "en": "Bat H̱efer",
+  "he": "בת חפר"
+ },
+ {
+  "geonameid": 293220,
+  "en": "Yavne’el",
+  "he": "יבנאל"
+ },
+ {
+  "geonameid": 386042,
+  "en": "Shibli",
+  "he": "שבלי"
+ },
+ {
+  "geonameid": 293020,
+  "en": "Tsur Hadassa",
+  "he": "צור הדסה"
+ },
+ {
+  "geonameid": 293126,
+  "en": "Zalafa",
+  "he": "זלפה"
+ },
+ {
+  "geonameid": 294142,
+  "en": "Muqeibila",
+  "he": "מקיבלה"
+ },
+ {
+  "geonameid": 293262,
+  "en": "Yad Binyamin",
+  "he": "יד בנימין"
+ },
+ {
+  "geonameid": 293657,
+  "en": "Sājūr",
+  "he": "Sājūr"
+ },
+ {
+  "geonameid": 294502,
+  "en": "Kfar Tavor",
+  "he": "כפר תבור"
+ },
+ {
+  "geonameid": 294140,
+  "en": "Muṣmuṣ",
+  "he": "Muṣmuṣ"
+ },
+ {
+  "geonameid": 12156429,
+  "en": "Umm Batin",
+  "he": "אום בטין"
+ },
+ {
+  "geonameid": 294571,
+  "en": "Kaukab Abū el Hījā",
+  "he": "כוכב אנו אל היג’א"
+ },
+ {
+  "geonameid": 293633,
+  "en": "Savyon",
+  "he": "סביון"
+ },
+ {
+  "geonameid": 295249,
+  "en": "El Mazra‘a",
+  "he": "El Mazra‘a"
+ },
+ {
+  "geonameid": 282597,
+  "en": "Naẖal Teqoa‘",
+  "he": "תקוע"
+ },
+ {
+  "geonameid": 386253,
+  "en": "Salama",
+  "he": "סלמה"
+ },
+ {
+  "geonameid": 295232,
+  "en": "Elyakhin",
+  "he": "אליכין"
+ },
+ {
+  "geonameid": 8183198,
+  "en": "‘Ein Naqūbā",
+  "he": "‘Ein Naqūbā"
+ },
+ {
+  "geonameid": 294613,
+  "en": "Kafr Barā",
+  "he": "כפר ברא"
+ },
+ {
+  "geonameid": 8428532,
+  "en": "Matan",
+  "he": "מתן"
+ },
+ {
+  "geonameid": 293273,
+  "en": "‘Uzayr",
+  "he": "‘Uzeir"
+ },
+ {
+  "geonameid": 295104,
+  "en": "Fassūta",
+  "he": "Fassūta"
+ },
+ {
+  "geonameid": 294611,
+  "en": "Kafr Kammā",
+  "he": "Kafr Kamā"
+ },
+ {
+  "geonameid": 294205,
+  "en": "Mi‘ilyā",
+  "he": "Mi‘ilyā"
+ },
+ {
+  "geonameid": 293688,
+  "en": "Rosh Pinna",
+  "he": "ראש פינה"
+ },
+ {
+  "geonameid": 282582,
+  "en": "Har Adar",
+  "he": "הר אדר"
+ },
+ {
+  "geonameid": 294627,
+  "en": "Jīsh",
+  "he": "Jīsh"
+ },
+ {
+  "geonameid": 8199422,
+  "en": "Revava",
+  "he": "רבבה"
+ },
+ {
+  "geonameid": 8199382,
+  "en": "Hashmonaim",
+  "he": "חשמונאים"
+ },
+ {
+  "geonameid": 295157,
+  "en": "Esh Sheikh Dannūn",
+  "he": "Esh Sheikh Dannūn"
+ },
+ {
+  "geonameid": 293449,
+  "en": "Sūlam",
+  "he": "Sūlam"
+ },
+ {
+  "geonameid": 8199389,
+  "en": "Na'ale",
+  "he": "נעלה"
+ },
+ {
+  "geonameid": 163684,
+  "en": "Tel Qatsir",
+  "he": "תל קציר"
+ },
+ {
+  "geonameid": 294661,
+  "en": "Ibṭīn",
+  "he": "אבטין"
+ },
+ {
+  "geonameid": 293014,
+  "en": "Tsur Moshe",
+  "he": "Ẕur Moshe"
+ },
+ {
+  "geonameid": 294607,
+  "en": "Kafr Miṣr",
+  "he": "Kafr Miṣr"
+ },
+ {
+  "geonameid": 173882,
+  "en": "Ghajar",
+  "he": "ע'ג'ר"
+ },
+ {
+  "geonameid": 8340977,
+  "en": "Gan Ner",
+  "he": "גן נר"
+ },
+ {
+  "geonameid": 294539,
+  "en": "Niẕẕan",
+  "he": "Niẕẕan"
+ },
+ {
+  "geonameid": 294998,
+  "en": "Giv‘at Brenner",
+  "he": "גבעת ברנר"
+ },
+ {
+  "geonameid": 8264691,
+  "en": "Shimshit",
+  "he": "שמשית"
+ },
+ {
+  "geonameid": 283989,
+  "en": "El‘azar",
+  "he": "אלעזר"
+ },
+ {
+  "geonameid": 8199383,
+  "en": "Lapid",
+  "he": "לפיד"
+ },
+ {
+  "geonameid": 294099,
+  "en": "Nā‘ūra",
+  "he": "Nā‘ūra"
+ },
+ {
+  "geonameid": 282727,
+  "en": "Miẕpé Yeriẖo",
+  "he": "מצפה יריחו"
+ },
+ {
+  "geonameid": 8265522,
+  "en": "Nofit",
+  "he": "נופית"
+ },
+ {
+  "geonameid": 295730,
+  "en": "Aẖi‘ezer",
+  "he": "אחיעזר"
+ },
+ {
+  "geonameid": 8199384,
+  "en": "Kfar NaOranim",
+  "he": "כפר האורנים"
+ },
+ {
+  "geonameid": 293580,
+  "en": "Bet Yitsẖaq Sha’ar H̱efer",
+  "he": "בית יצחק שער חפר"
+ },
+ {
+  "geonameid": 8139973,
+  "en": "Aẖuzzat Baraq",
+  "he": "Aẖuzzat Baraq"
+ },
+ {
+  "geonameid": 8199388,
+  "en": "Nili",
+  "he": "נילי"
+ },
+ {
+  "geonameid": 294247,
+  "en": "Metula",
+  "he": "מטלה"
+ },
+ {
+  "geonameid": 295565,
+  "en": "Bareqet",
+  "he": "ברקת"
+ },
+ {
+  "geonameid": 8072868,
+  "en": "Merkaz Shapira",
+  "he": "מרכז שפירא"
+ },
+ {
+  "geonameid": 293319,
+  "en": "Tifraẖ",
+  "he": "Tifraẖ"
+ },
+ {
+  "geonameid": 390265,
+  "en": "Bet H̱ashmonay",
+  "he": "בית השמונאי"
+ },
+ {
+  "geonameid": 294003,
+  "en": "Nordiya",
+  "he": "נורדיה"
+ },
+ {
+  "geonameid": 8199379,
+  "en": "Nof Ayalon",
+  "he": "נוף איילון"
+ },
+ {
+  "geonameid": 283047,
+  "en": "Kokhav HaShaẖar",
+  "he": "כוכב השחר"
+ },
+ {
+  "geonameid": 293508,
+  "en": "Shtulim",
+  "he": "שתולים"
+ },
+ {
+  "geonameid": 172119,
+  "en": "‘Ein Qunīya",
+  "he": "‘Ein Qunīya"
+ },
+ {
+  "geonameid": 294410,
+  "en": "Ma‘agan Mikha’el",
+  "he": "מעגן מיכאל"
+ },
+ {
+  "geonameid": 294392,
+  "en": "Ma‘galim",
+  "he": "מעגלים"
+ },
+ {
+  "geonameid": 443090,
+  "en": "H̱ispin",
+  "he": "חספין"
+ },
+ {
+  "geonameid": 386169,
+  "en": "Hosha‘ya",
+  "he": "הושעיה"
+ },
+ {
+  "geonameid": 8140105,
+  "en": "Giv‘at Avni",
+  "he": "Giv‘at Avni"
+ },
+ {
+  "geonameid": 386194,
+  "en": "Rumat al-Hayb",
+  "he": "רומת היב"
+ },
+ {
+  "geonameid": 294089,
+  "en": "Nayn",
+  "he": "נין"
+ },
+ {
+  "geonameid": 8374146,
+  "en": "Khirbat Abu Tulūl",
+  "he": "Khirbat Abu Tulūl"
+ },
+ {
+  "geonameid": 293585,
+  "en": "Sha‘ar Efrayim",
+  "he": "שער אפרים"
+ },
+ {
+  "geonameid": 293590,
+  "en": "Sha‘alvim",
+  "he": "שעלבים"
+ },
+ {
+  "geonameid": 294498,
+  "en": "Kefar Vitqin",
+  "he": "כפר ויתקין"
+ },
+ {
+  "geonameid": 6929924,
+  "en": "Midreshet Ben-Gurion",
+  "he": "מדרשת בן גוריון"
+ },
+ {
+  "geonameid": 8264692,
+  "en": "Giv‘at Ela",
+  "he": "גבעת אלה"
+ },
+ {
+  "geonameid": 294214,
+  "en": "Migdal",
+  "he": "מגדל"
+ },
+ {
+  "geonameid": 294470,
+  "en": "Meisir",
+  "he": "מיסר"
+ },
+ {
+  "geonameid": 294508,
+  "en": "Kfar Shmaryahu",
+  "he": "כפר שמריהו"
+ },
+ {
+  "geonameid": 8265550,
+  "en": "‘Adi",
+  "he": "‘Adi"
+ },
+ {
+  "geonameid": 295131,
+  "en": "Taiyiba",
+  "he": "Eṭ Ṭaiyiba"
+ },
+ {
+  "geonameid": 293648,
+  "en": "Ṣandala",
+  "he": "צנדלה"
+ },
+ {
+  "geonameid": 295123,
+  "en": "Even Shemu’el",
+  "he": "אבן שמואל"
+ },
+ {
+  "geonameid": 294093,
+  "en": "Neẖalim",
+  "he": "נחלים"
+ },
+ {
+  "geonameid": 295727,
+  "en": "Aẖituv",
+  "he": "אחיטוב"
+ },
+ {
+  "geonameid": 8309927,
+  "en": "H̱amam",
+  "he": "H̱amam"
+ },
+ {
+  "geonameid": 294347,
+  "en": "Ma’or",
+  "he": "מאור"
+ },
+ {
+  "geonameid": 293852,
+  "en": "Qidron",
+  "he": "קדרון"
+ },
+ {
+  "geonameid": 293191,
+  "en": "Yesud HaMa‘ala",
+  "he": "Yesud HaMa‘ala"
+ },
+ {
+  "geonameid": 8183071,
+  "en": "Karmé Yosef",
+  "he": "כרמי יוסף"
+ },
+ {
+  "geonameid": 294135,
+  "en": "Na‘an",
+  "he": "נען"
+ },
+ {
+  "geonameid": 8066409,
+  "en": "‘Aramsha",
+  "he": "ערמשה"
+ },
+ {
+  "geonameid": 295424,
+  "en": "Bet Yitsẖaq",
+  "he": "Bet Yiẕẖaq"
+ },
+ {
+  "geonameid": 295182,
+  "en": "Ein Vered",
+  "he": "עין ורד"
+ },
+ {
+  "geonameid": 295582,
+  "en": "‘Azriqam",
+  "he": "‘Azriqam"
+ },
+ {
+  "geonameid": 295011,
+  "en": "Gilat",
+  "he": "גילת"
+ },
+ {
+  "geonameid": 294147,
+  "en": "Motsa ‘Illit",
+  "he": "מוצא עלית"
+ },
+ {
+  "geonameid": 293906,
+  "en": "Poriyya",
+  "he": "פוריה"
+ },
+ {
+  "geonameid": 295473,
+  "en": "Bet El‘azari",
+  "he": "בית אלעזרי"
+ },
+ {
+  "geonameid": 294533,
+  "en": "Kfar Hess",
+  "he": "כפר הס"
+ },
+ {
+  "geonameid": 8199393,
+  "en": "Dolev",
+  "he": "דולב"
+ },
+ {
+  "geonameid": 293617,
+  "en": "Sde ‘Uziyyahu",
+  "he": "שדה עוזיהו"
+ },
+ {
+  "geonameid": 295421,
+  "en": "Bet Zayit",
+  "he": "בית זית"
+ },
+ {
+  "geonameid": 293538,
+  "en": "Shefayim",
+  "he": "שפיים"
+ },
+ {
+  "geonameid": 295042,
+  "en": "Gesher HaZiv",
+  "he": "גשר הזיו"
+ },
+ {
+  "geonameid": 293248,
+  "en": "Yagur",
+  "he": "יגור"
+ },
+ {
+  "geonameid": 295185,
+  "en": "Ein Sarid",
+  "he": "עין שריד"
+ },
+ {
+  "geonameid": 293009,
+  "en": "Be’er Toviyya",
+  "he": "באר טוביה"
+ },
+ {
+  "geonameid": 9618076,
+  "en": "Kammana",
+  "he": "כמאנה"
+ },
+ {
+  "geonameid": 8262019,
+  "en": "Moreshet",
+  "he": "מורשת"
+ },
+ {
+  "geonameid": 294091,
+  "en": "Neẖusha",
+  "he": "נחושה"
+ },
+ {
+  "geonameid": 294302,
+  "en": "Matsliaẖ",
+  "he": "מצליח"
+ },
+ {
+  "geonameid": 295458,
+  "en": "Bet HaShitta",
+  "he": "בית השטה"
+ },
+ {
+  "geonameid": 294537,
+  "en": "Kfar HaRo’e",
+  "he": "Kefar HaRo’e"
+ },
+ {
+  "geonameid": 293701,
+  "en": "Rishpon",
+  "he": "רשפון"
+ },
+ {
+  "geonameid": 293679,
+  "en": "Rummāna",
+  "he": "רמנה"
+ },
+ {
+  "geonameid": 293310,
+  "en": "Timrat",
+  "he": "תמרת"
+ },
+ {
+  "geonameid": 293905,
+  "en": "Poria Illit",
+  "he": "Poriyya ‘Illit"
+ },
+ {
+  "geonameid": 294505,
+  "en": "Kfar Sirkin",
+  "he": "כפר סירקין"
+ },
+ {
+  "geonameid": 293976,
+  "en": "Ora",
+  "he": "אורה"
+ },
+ {
+  "geonameid": 295284,
+  "en": "‘Ein Rāfa",
+  "he": "‘Ein Rāfa"
+ },
+ {
+  "geonameid": 294079,
+  "en": "Nes Harim",
+  "he": "נס הרים"
+ },
+ {
+  "geonameid": 295455,
+  "en": "Bet H̱ilqiyya",
+  "he": "Bet H̱ilqiyya"
+ },
+ {
+  "geonameid": 295224,
+  "en": "‘En Boqeq",
+  "he": "עין בוקק"
+ },
+ {
+  "geonameid": 293476,
+  "en": "Shoresh",
+  "he": "שרש"
+ },
+ {
+  "geonameid": 295728,
+  "en": "Aẖisamakh",
+  "he": "Aẖisamakh"
+ },
+ {
+  "geonameid": 11979661,
+  "en": "Yoqneam",
+  "he": "יקנעם - מושבה"
+ },
+ {
+  "geonameid": 293094,
+  "en": "Zekharya",
+  "he": "זכריה"
+ },
+ {
+  "geonameid": 9978429,
+  "en": "Manshīyet Zabda",
+  "he": "מנשית זבדה"
+ },
+ {
+  "geonameid": 293985,
+  "en": "‘Olesh",
+  "he": "‘Olesh"
+ },
+ {
+  "geonameid": 293291,
+  "en": "Udim",
+  "he": "אודים"
+ },
+ {
+  "geonameid": 295536,
+  "en": "Be’er Ora",
+  "he": "באר אורה"
+ },
+ {
+  "geonameid": 294044,
+  "en": "Neve Yamin",
+  "he": "נוה ימין"
+ },
+ {
+  "geonameid": 294526,
+  "en": "Kfar Menaẖem",
+  "he": "כפר מנחם"
+ },
+ {
+  "geonameid": 294517,
+  "en": "Kfar Rosh HaNiqra",
+  "he": "כפר ראש הנקרה"
+ },
+ {
+  "geonameid": 295510,
+  "en": "Bne Re’em",
+  "he": "Bene Re’ém"
+ },
+ {
+  "geonameid": 10860931,
+  "en": "Giv'ot Bar",
+  "he": "גבעות בר"
+ },
+ {
+  "geonameid": 295511,
+  "en": "Bne Dror",
+  "he": "בני דרור"
+ },
+ {
+  "geonameid": 293410,
+  "en": "Tel ‘Adashim",
+  "he": "תל עדשים"
+ },
+ {
+  "geonameid": 293187,
+  "en": "Yif‘at",
+  "he": "יפעת"
+ },
+ {
+  "geonameid": 294395,
+  "en": "Mabbu‘im",
+  "he": "מבועים"
+ },
+ {
+  "geonameid": 390289,
+  "en": "Mazor",
+  "he": "מזור"
+ },
+ {
+  "geonameid": 295395,
+  "en": "Biẕẕaron",
+  "he": "בצרון"
+ },
+ {
+  "geonameid": 293431,
+  "en": "Tal Shaẖar",
+  "he": "טל שחר"
+ },
+ {
+  "geonameid": 293543,
+  "en": "Shave Tsiyyon",
+  "he": "Shavé Ẕiyyon"
+ },
+ {
+  "geonameid": 293616,
+  "en": "Sde Warburg",
+  "he": "שדה ורבורג"
+ },
+ {
+  "geonameid": 294785,
+  "en": "H̱emed",
+  "he": "חמד"
+ },
+ {
+  "geonameid": 294204,
+  "en": "Mikhmoret",
+  "he": "מכמרת"
+ },
+ {
+  "geonameid": 295497,
+  "en": "Berekhya",
+  "he": "ברכיה"
+ },
+ {
+  "geonameid": 294674,
+  "en": "H̱ulda",
+  "he": "חולדה"
+ },
+ {
+  "geonameid": 295372,
+  "en": "Bustan HaGalil",
+  "he": "בסתן הגליל"
+ },
+ {
+  "geonameid": 294781,
+  "en": "H̱erut",
+  "he": "חרות"
+ },
+ {
+  "geonameid": 12031827,
+  "en": "Be'er Ganim",
+  "he": "באר גנים"
+ },
+ {
+  "geonameid": 294012,
+  "en": "Nitsane ‘Oz",
+  "he": "Niẕẕané ‘Oz"
+ },
+ {
+  "geonameid": 293038,
+  "en": "Tsofit",
+  "he": "צופית"
+ },
+ {
+  "geonameid": 293080,
+  "en": "Tsrufa",
+  "he": "צרופה"
+ },
+ {
+  "geonameid": 294021,
+  "en": "Nir Tsvi",
+  "he": "ניר צבי"
+ },
+ {
+  "geonameid": 294995,
+  "en": "Giv‘at H̱ayyim Iẖud",
+  "he": "גבעת חיים אחוד"
+ },
+ {
+  "geonameid": 294185,
+  "en": "Mishmar Ha‘Emeq",
+  "he": "Mishmar Ha‘Emeq"
+ },
+ {
+  "geonameid": 294980,
+  "en": "Giv‘at Ye‘arim",
+  "he": "גבעת ירעים"
+ },
+ {
+  "geonameid": 294992,
+  "en": "Giv‘ati",
+  "he": "Giv‘ati"
+ },
+ {
+  "geonameid": 295225,
+  "en": "‘En Ayyala",
+  "he": "עין אילה"
+ },
+ {
+  "geonameid": 293284,
+  "en": "Umm el Quṭūf",
+  "he": "Umm el Quṭūf"
+ },
+ {
+  "geonameid": 293605,
+  "en": "‘Atsmon Segev",
+  "he": "שגב"
+ },
+ {
+  "geonameid": 294558,
+  "en": "Kfar Bilu",
+  "he": "כפר בילו"
+ },
+ {
+  "geonameid": 293305,
+  "en": "Tirat Yehuda",
+  "he": "טירת יהידה"
+ },
+ {
+  "geonameid": 293182,
+  "en": "Yinnon",
+  "he": "ינון"
+ },
+ {
+  "geonameid": 294029,
+  "en": "Nir Gallim",
+  "he": "ניר גלים"
+ },
+ {
+  "geonameid": 293256,
+  "en": "Yad Rambam",
+  "he": "יד רמב’’ם"
+ },
+ {
+  "geonameid": 293785,
+  "en": "Ramat HaKovesh",
+  "he": "Ramat HaKovésh"
+ },
+ {
+  "geonameid": 295635,
+  "en": "‘Arugot",
+  "he": "ערוגות"
+ },
+ {
+  "geonameid": 295241,
+  "en": "Elon",
+  "he": "אילון"
+ },
+ {
+  "geonameid": 295263,
+  "en": "Elishama‘",
+  "he": "אלישמע"
+ },
+ {
+  "geonameid": 294286,
+  "en": "Megadim",
+  "he": "מגדים"
+ },
+ {
+  "geonameid": 295513,
+  "en": "Moledet",
+  "he": "מולדת"
+ },
+ {
+  "geonameid": 294043,
+  "en": "Neve Yaraq",
+  "he": "Newé Yaraq"
+ },
+ {
+  "geonameid": 295007,
+  "en": "Gimzo",
+  "he": "גמזו"
+ },
+ {
+  "geonameid": 294805,
+  "en": "HaZor‘im",
+  "he": "HaZore‘im"
+ },
+ {
+  "geonameid": 294273,
+  "en": "Menaẖemya",
+  "he": "Menaẖemya"
+ },
+ {
+  "geonameid": 294497,
+  "en": "Kfar Warburg",
+  "he": "כפר ורבורג"
+ },
+ {
+  "geonameid": 12156602,
+  "en": "Drijat",
+  "he": "דריג'את"
+ },
+ {
+  "geonameid": 295331,
+  "en": "Dvira",
+  "he": "דבירה"
+ },
+ {
+  "geonameid": 294295,
+  "en": "Matsuva",
+  "he": "Maẕẕuva"
+ },
+ {
+  "geonameid": 293704,
+  "en": "Rinnatya",
+  "he": "רינתיה"
+ },
+ {
+  "geonameid": 294521,
+  "en": "Kfar Netter",
+  "he": "כפר נטר"
+ },
+ {
+  "geonameid": 293078,
+  "en": "Zetan",
+  "he": "זיתן"
+ },
+ {
+  "geonameid": 294532,
+  "en": "Kfar H̱ittim",
+  "he": "Kefar H̱ittim"
+ },
+ {
+  "geonameid": 293706,
+  "en": "Riẖaniya",
+  "he": "Rīḥānīya"
+ },
+ {
+  "geonameid": 8261862,
+  "en": "Tal El",
+  "he": "טל אל"
+ },
+ {
+  "geonameid": 293231,
+  "en": "Yarẖiv",
+  "he": "ירחיב"
+ },
+ {
+  "geonameid": 294092,
+  "en": "Nehora",
+  "he": "נהורה"
+ },
+ {
+  "geonameid": 295037,
+  "en": "Geva‘ Karmel",
+  "he": "גבע כרמל"
+ },
+ {
+  "geonameid": 295535,
+  "en": "Be’erotayim",
+  "he": "Be’erotayim"
+ },
+ {
+  "geonameid": 386266,
+  "en": "Yuvallim",
+  "he": "יובלים"
+ },
+ {
+  "geonameid": 8309435,
+  "en": "Bar Yoẖay",
+  "he": "בר יוחאי"
+ },
+ {
+  "geonameid": 8199390,
+  "en": "Giv'on HaHadasha",
+  "he": "גבעון החדשה"
+ },
+ {
+  "geonameid": 295471,
+  "en": "Bet ‘Ezra",
+  "he": "Bet ‘Ezra"
+ },
+ {
+  "geonameid": 295223,
+  "en": "‘En Dor",
+  "he": "‘En Dor"
+ },
+ {
+  "geonameid": 294928,
+  "en": "H̱agor",
+  "he": "חגור"
+ },
+ {
+  "geonameid": 293755,
+  "en": "Ramot Menashe",
+  "he": "רמות מנשה"
+ },
+ {
+  "geonameid": 294244,
+  "en": "Mevo Betar",
+  "he": "מבוא ניתר"
+ },
+ {
+  "geonameid": 294942,
+  "en": "H̱adid",
+  "he": "חדיד"
+ },
+ {
+  "geonameid": 295509,
+  "en": "Bne Tsiyon",
+  "he": "Bené Ẕiyyon"
+ },
+ {
+  "geonameid": 293620,
+  "en": "Sde Neẖemya",
+  "he": "שדה נחמיה"
+ },
+ {
+  "geonameid": 295464,
+  "en": "Bet HaGaddi",
+  "he": "בית הגדי"
+ },
+ {
+  "geonameid": 293228,
+  "en": "Yashresh",
+  "he": "ישרש"
+ },
+ {
+  "geonameid": 295743,
+  "en": "Afiqim",
+  "he": "אפיקים"
+ },
+ {
+  "geonameid": 294388,
+  "en": "Maggal",
+  "he": "מגל"
+ },
+ {
+  "geonameid": 12156768,
+  "en": "Tirabin al-Sana",
+  "he": "תרבין א-צאנע (יישוב)"
+ },
+ {
+  "geonameid": 295181,
+  "en": "‘En Ya‘aqov",
+  "he": "‘En Ya‘aqov"
+ },
+ {
+  "geonameid": 295480,
+  "en": "Bet ‘Arif",
+  "he": "בית עריף"
+ },
+ {
+  "geonameid": 294680,
+  "en": "H̱osen",
+  "he": "H̱osen"
+ },
+ {
+  "geonameid": 293019,
+  "en": "Tsuri’el",
+  "he": "Ẕuri’el"
+ },
+ {
+  "geonameid": 295375,
+  "en": "Burgeta",
+  "he": "בורגתה"
+ },
+ {
+  "geonameid": 293455,
+  "en": "Sitriyya",
+  "he": "סתריה"
+ },
+ {
+  "geonameid": 295538,
+  "en": "Be’eri",
+  "he": "בארי"
+ },
+ {
+  "geonameid": 8265539,
+  "en": "Allon HaGalil",
+  "he": "אלון הגליל"
+ },
+ {
+  "geonameid": 293092,
+  "en": "Tselafon",
+  "he": "צלפון"
+ },
+ {
+  "geonameid": 8199387,
+  "en": "Beit Horon",
+  "he": "בית חורון"
+ },
+ {
+  "geonameid": 295143,
+  "en": "Eshta’ol",
+  "he": "Eshta’ol"
+ },
+ {
+  "geonameid": 295512,
+  "en": "Bne Darom",
+  "he": "Bené Darom"
+ },
+ {
+  "geonameid": 295425,
+  "en": "Bet Yehoshua‘",
+  "he": "Bet Yehoshua‘"
+ },
+ {
+  "geonameid": 295587,
+  "en": "Ayyelet HaShaẖar",
+  "he": "Ayyelet HaShaẖar"
+ },
+ {
+  "geonameid": 293781,
+  "en": "Ramat HaShofet",
+  "he": "רמת השופט"
+ },
+ {
+  "geonameid": 293608,
+  "en": "Sdot Yam",
+  "he": "שדות ים"
+ },
+ {
+  "geonameid": 293729,
+  "en": "Regba",
+  "he": "רגבה"
+ },
+ {
+  "geonameid": 8265537,
+  "en": "Harduf",
+  "he": "הרדוף"
+ },
+ {
+  "geonameid": 8310823,
+  "en": "Gilon",
+  "he": "גילון"
+ },
+ {
+  "geonameid": 293718,
+  "en": "Reshafim",
+  "he": "רשפים"
+ },
+ {
+  "geonameid": 8262022,
+  "en": "Mitspe Aviv",
+  "he": "מצפה אביב"
+ },
+ {
+  "geonameid": 295492,
+  "en": "Beror H̱ayil",
+  "he": "Beror H̱ayil"
+ },
+ {
+  "geonameid": 293615,
+  "en": "Sde Ya‘aqov",
+  "he": "שדה יעקב"
+ },
+ {
+  "geonameid": 295228,
+  "en": "Emunim",
+  "he": "אמונים"
+ },
+ {
+  "geonameid": 295484,
+  "en": "Bet Alfa",
+  "he": "בית אלפא"
+ },
+ {
+  "geonameid": 294616,
+  "en": "Kabri",
+  "he": "כברי"
+ },
+ {
+  "geonameid": 295576,
+  "en": "Baẖan",
+  "he": "בחן"
+ },
+ {
+  "geonameid": 294177,
+  "en": "Mishmeret",
+  "he": "משמרת"
+ },
+ {
+  "geonameid": 293336,
+  "en": "Tel Yitsẖaq",
+  "he": "Tel Yiẕẖaq"
+ },
+ {
+  "geonameid": 294449,
+  "en": "Kokhav Michael Sobell",
+  "he": "Kokhav Mikha’él Sobell"
+ },
+ {
+  "geonameid": 295439,
+  "en": "Bet Qama",
+  "he": "בית קמה"
+ },
+ {
+  "geonameid": 293624,
+  "en": "Sde H̱emed",
+  "he": "שדה חמד"
+ },
+ {
+  "geonameid": 295367,
+  "en": "Dafna",
+  "he": "דפנה"
+ },
+ {
+  "geonameid": 294520,
+  "en": "Kfar Pines",
+  "he": "כפר פינס"
+ },
+ {
+  "geonameid": 8140106,
+  "en": "Mitspe Netofa",
+  "he": "מצפה נטופה"
+ },
+ {
+  "geonameid": 295504,
+  "en": "Ben Zakkay",
+  "he": "בן זכאי"
+ },
+ {
+  "geonameid": 294178,
+  "en": "Mishmarot",
+  "he": "משמרות"
+ },
+ {
+  "geonameid": 294288,
+  "en": "Mefallesim",
+  "he": "מפלסים"
+ },
+ {
+  "geonameid": 294435,
+  "en": "Lahavot H̱aviva",
+  "he": "Lahavot H̱aviva"
+ },
+ {
+  "geonameid": 293774,
+  "en": "Ramat Yoẖanan",
+  "he": "רמת יוחנן"
+ },
+ {
+  "geonameid": 10247989,
+  "en": "Giv‘at H̱ayyim Me’uẖad",
+  "he": "גבעת חיים מאחד"
+ },
+ {
+  "geonameid": 294184,
+  "en": "Mishmar HaNegev",
+  "he": "משמר הנגב"
+ },
+ {
+  "geonameid": 293057,
+  "en": "Tsippori",
+  "he": "צפורי"
+ },
+ {
+  "geonameid": 170378,
+  "en": "Fīq",
+  "he": null
+ },
+ {
+  "geonameid": 173550,
+  "en": "Al Buţayḩah",
+  "he": null
+ },
+ {
+  "geonameid": 173601,
+  "en": "Al Khushnīyah",
+  "he": null
+ }
+]

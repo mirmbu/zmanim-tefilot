@@ -1,0 +1,112 @@
+/* מסך התצוגה (Display.jsx). המסך מצויר על בד קבוע של 1920x1080 שמוגדל לגודל הטלוויזיה (useScale). */
+.stage-wrap { position: fixed; inset: 0; background: #14212f; overflow: hidden; cursor: none; }
+/* הבד עצמו. grid-template-rows קובע את גובה האזורים מלמעלה למטה: כותרת 150 | פס תפילות 140 | אזור מרכזי (גמיש) | שמחות 118. */
+/* להגדלת אזור: להגדיל כאן ולהקטין אחר, הסכום חייב להישאר 1080. */
+.stage {
+  position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center;
+  direction: rtl; background: radial-gradient(ellipse at 50% 0%, #fffdf6 0%, var(--cream) 70%);
+  display: grid; grid-template-rows: 150px 140px 1fr 118px; gap: 14px; padding: 26px 32px;
+  font-family: var(--sans); color: var(--ink);
+}
+.stage::before { /* מסגרת זהב עדינה */
+  content: ""; position: absolute; inset: 10px; border: 1px solid var(--gold-soft); border-radius: 14px; pointer-events: none;
+}
+.loading { grid-row: 1 / -1; display: grid; place-items: center; font: 500 40px var(--serif); color: var(--muted); }
+.empty { color: var(--muted); font-size: 22px; padding: 8px 4px; }
+.empty.pad { padding: 22px; }
+
+/* ---------- כותרת ---------- */
+.hd { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.hd-logo { height: 136px; mix-blend-mode: multiply; justify-self: center; }
+.hd-side { display: flex; flex-direction: column; gap: 4px; }
+.hd-right { align-items: flex-start; }
+.hd-left { align-items: flex-end; }
+.hd-weekday { font: 500 26px var(--serif); color: var(--gold-deep); letter-spacing: 1px; }
+.hd-hebdate { font: 900 50px/1.1 var(--serif); color: var(--navy); }
+.hd-events { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.hd-events span { font: 500 21px var(--sans); color: var(--navy); background: #fff; border: 1px solid var(--gold-soft); border-radius: 999px; padding: 2px 16px; }
+.hd-clock { font: 500 72px/1 var(--sans); color: var(--navy); direction: ltr; letter-spacing: 2px; }
+.hd-greg { font: 400 24px var(--sans); color: var(--muted); }
+
+/* ---------- זמני תפילות ---------- */
+.pstrip { gap: 0; background: var(--navy); border-radius: 16px; color: #fff; overflow: hidden; min-height: 0; }
+.pb { flex-direction: column; justify-content: center; padding: 10px 26px; min-width: 0; }
+.pb-main { flex: 1; }
+.pb-next { flex: 0 0 auto; border-inline-start: 1px solid rgba(227, 214, 168, 0.35); background: rgba(255, 255, 255, 0.05); max-width: 46%; }
+.pb-label { font: 500 20px var(--sans); color: var(--gold-soft); margin-bottom: 4px; }
+.pb-groups { display: flex; gap: 34px; align-items: flex-start; min-height: 0; }
+.pb .empty { color: rgba(255, 255, 255, 0.65); }
+.pg { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pg-name { font: 700 30px var(--serif); color: var(--gold-soft); }
+.pg-times { display: flex; flex-direction: column; flex-wrap: wrap; max-height: 78px; column-gap: 24px; }
+.pg-t { display: flex; align-items: baseline; gap: 8px; line-height: 1.25; }
+.pg-time { font: 700 33px var(--serif); direction: ltr; unicode-bidi: isolate; }
+.pg-label { font: 400 17px var(--sans); color: rgba(255, 255, 255, 0.72); }
+.pb-next .pg-time { font-size: 25px; }
+.pb-next .pg-name { font-size: 22px; }
+
+/* ---------- אזור מרכזי ---------- */
+.main { display: grid; grid-template-columns: 450px 1fr 540px; gap: 18px; min-height: 0; }
+/* כרטיס לבן עם מסגרת עדינה, משותף לכל הפאנלים. .panel-head = כותרת הפאנל. */
+.panel { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 6px 22px rgba(31, 50, 72, 0.06); display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.panel-head { position: relative; display: flex; justify-content: space-between; align-items: baseline; padding: 9px 22px; border-bottom: 1px solid var(--line); font: 700 28px var(--serif); color: var(--navy); }
+.panel-head small { font: 400 19px var(--sans); color: var(--muted); }
+.panel-head::after { content: ""; position: absolute; inset-inline-start: 22px; bottom: -1px; width: 60px; height: 2px; background: var(--gold); }
+
+/* גלילה אוטומטית איטית לתוכן ארוך (AutoScroll ב-Display.jsx). */
+.autoscroll { flex: 1; min-height: 0; overflow: hidden; position: relative; }
+.as-inner.moving { animation: as-scroll var(--dur) ease-in-out infinite alternate; }
+@keyframes as-scroll { 0%, 8% { transform: translateY(0); } 92%, 100% { transform: translateY(var(--dist)); } }
+
+/* זמני היום */
+.z-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 4px 22px; border-bottom: 1px dashed var(--line); }
+.z-title { font: 500 22px var(--sans); color: var(--ink); white-space: nowrap; }
+.z-times { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 2px 14px; direction: ltr;}
+.z-item { display: inline-flex; align-items: baseline; gap: 5px; }
+.z-method { font: 400 15px var(--sans); color: var(--muted); }
+.z-time { font: 700 30px var(--serif); color: var(--navy); direction: ltr; unicode-bidi: isolate; }
+.shabbat { padding: 8px 22px 10px; background: linear-gradient(180deg, #fbf6e6, #f6efd6); border-top: 1px solid var(--gold-soft); }
+.sh-title { font: 700 23px var(--serif); color: var(--gold-deep); }
+.sh-times { display: flex; gap: 26px; font: 400 21px var(--sans); }
+.sh-times b { font: 700 25px var(--serif); color: var(--navy); direction: ltr; unicode-bidi: isolate; margin-inline-start: 4px; }
+
+/* הודעות */
+.ap-one { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 18px 44px; gap: 14px; animation: fadein 0.9s ease; overflow: hidden; }
+.ap-one h2 { margin: 0; font: 900 56px/1.15 var(--serif); color: var(--navy); }
+.ap-one p { margin: 0; font: 400 36px/1.4 var(--sans); color: var(--ink); white-space: pre-line; }
+.ap-img { max-width: 100%; max-height: 270px; object-fit: contain; border-radius: 12px; }
+.dots { display: flex; justify-content: center; gap: 10px; padding: 10px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.dots i.on { background: var(--gold); }
+.ap-all { padding: 12px 18px; }
+.ap-mini { display: flex; gap: 16px; align-items: center; padding: 14px 16px; margin-bottom: 12px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.ap-mini img { width: 150px; height: 110px; object-fit: cover; border-radius: 8px; }
+.ap-mini h3 { margin: 0 0 4px; font: 700 32px var(--serif); color: var(--navy); }
+.ap-mini p { margin: 0; font: 400 25px/1.35 var(--sans); white-space: pre-line; }
+.ap-empty { align-items: center; justify-content: center; gap: 18px; background: linear-gradient(180deg, var(--paper), #faf5e6); }
+.ap-welcome { font: 700 44px var(--serif); color: var(--navy); text-align: center; padding: 0 30px; }
+.orn { width: 140px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* תוספות */
+.tp-item { display: flex; padding: 12px 22px; border-bottom: 1px dashed var(--line); }
+.tp-text { font: 500 33px/1.3 var(--serif); color: var(--navy); }
+.tp-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.tp-chips span { font: 500 16px var(--sans); color: var(--gold-deep); background: #fbf6e6; border: 1px solid var(--gold-soft); border-radius: 999px; padding: 1px 12px; }
+
+/* שמחות */
+.sb { display: flex; align-items: stretch; gap: 16px; position: relative; }
+.sb-label { flex: 0 0 150px; display: grid; place-items: center; text-align: center; font: 700 28px/1.2 var(--serif); color: #fff; background: var(--gold-deep); border-radius: 16px; }
+.sb-cards { flex: 1; display: flex; gap: 16px; min-width: 0; animation: fadein 0.8s ease; align-items: stretch; }
+.sb-cards .empty { align-self: center; }
+.sb-card { flex: 1; min-width: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 10px 20px; display: flex; flex-direction: column; justify-content: center; gap: 2px; box-shadow: 0 6px 22px rgba(31, 50, 72, 0.06); overflow: hidden; }
+.sb-top { display: flex; justify-content: space-between; align-items: center; }
+.sb-kind { font: 500 18px var(--sans); color: var(--gold-deep); }
+.sb-rel { font: 700 17px var(--sans); color: #fff; background: var(--navy); border-radius: 999px; padding: 0 12px; }
+.sb-title { font: 700 29px/1.2 var(--serif); color: var(--navy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sb-when { font: 400 19px var(--sans); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sb-note { font: 400 17px var(--sans); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sb-page { position: absolute; inset-inline-end: 6px; top: -22px; font: 400 15px var(--sans); color: var(--muted); }
+
+/* הודעת "אין חיבור לשרת" כשהמסך לא מצליח להתעדכן. */
+.offline { position: absolute; bottom: 14px; inset-inline-start: 50%; transform: translateX(50%); background: rgba(164, 55, 47, 0.92); color: #fff; font: 500 18px var(--sans); padding: 4px 18px; border-radius: 999px; z-index: 5; }
