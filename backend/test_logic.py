@@ -55,39 +55,8 @@ def test_schedule():
     assert len(rows) == 55  # 12.9.2026 עד 1.10.2027 = 55 שבתות
 
 
-def test_excel_and_api():
-    """בודק את נקודות הקצה של הייצוא ואת תוכן קובץ האקסל שנוצר (כותרות, שורות ריקות, שעות)."""
-    import main
-    import providers
-    from fastapi.testclient import TestClient
-
-    providers.provider = FakeProvider()
-    client = TestClient(main.app)
-
-    opts = client.get("/api/options").json()
-    assert len(opts["prayers"]) == 4 and len(opts["years"]) == 4
-    assert len(client.get("/api/cities").json()) >= 4
-
-    body = {
-        "geonameid": 294801,
-        "hebrew_year": 5787,
-        "prayers": [{"type": "shacharit", "anchor": "shma_gra", "name": "שחרית", "before": 0, "after": 7}],
-    }
-    r = client.post("/api/export", json=body)
-    assert r.status_code == 200, r.text
-    ws = load_workbook(BytesIO(r.content)).worksheets[0]
-    assert [c.value for c in ws[1]] == ["פרשה", "תאריך עברי", "שחרית"]
-    assert ws.cell(row=2, column=1).value is None      # שורה ריקה לחג
-    assert ws.cell(row=3, column=1).value == "בראשית"
-    assert ws.cell(row=3, column=3).value == time(9, 5)  # 09:01:59 + 7 = 09:08:59 -> 09:05
-
-    bad = dict(body, prayers=[{"type": "shacharit", "anchor": "sunset"}])
-    assert client.post("/api/export", json=bad).status_code == 400
-    assert client.post("/api/export", json=dict(body, geonameid=1)).status_code == 400
-
 
 if __name__ == "__main__":
     test_hebrew()
     test_schedule()
-    test_excel_and_api()
     print("כל הבדיקות עברו")

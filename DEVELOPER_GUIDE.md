@@ -6,7 +6,7 @@
 ## מפת הפרויקט
 
     backend/                      השרת (Python, FastAPI)
-      main.py                     נקודת הכניסה: מחבר הכל + ייצוא לאקסל
+      main.py                     נקודת הכניסה: מחבר הכל
       auth.py                     כניסה, התנתקות, שחזור סיסמה, הרשאות (current_user / main_user)
       admin_api.py                כל ממשק הניהול: מניינים, הודעות, שמחות, תוספות, הגדרות, משתמשים, העלאת תמונות
       display.py                  בניית המידע למסך התצוגה (GET /api/display) + כללי מעבר יום
@@ -14,8 +14,8 @@
       models.py, db.py            טבלאות מסד הנתונים והחיבור אליו
       settings_service.py         הגדרות כלליות וברירות המחדל שלהן
       anchors.py                  זמני היום: מה מוצג במסך ומה אפשר לבחור כנקודת ייחוס
-      catalog.py                  תפילות ונקודות ייחוס בייצוא לאקסל + עיגול (ROUND_MINUTES)
-      builder.py, excel_export.py חישוב הלו"ז השנתי ויצירת קובץ האקסל
+      catalog.py                  תפילות ונקודות ייחוס + עיגול (ROUND_MINUTES)
+      builder.py                  חישוב הלו"ז השנתי 
       hebcal_client.py            הפנייה היחידה לאתר חיצוני (Hebcal) + שמירת תוצאות ב-cache
       zmanim_service.py           זמני יום לתאריך בודד (חלון חודשי)
       cities.py, cities_il.json   רשימת היישובים (נבנית ע"י build_cities.py)
@@ -28,7 +28,6 @@
       main.jsx                    הכתובות: / ייצוא, /display תצוגה, /admin ניהול
       theme.css                   צבעים וגופנים לכל המערכת
       shared/                     api.js (קריאות לשרת), CityPicker (בוחר יישוב)
-      export/                     מסך הייצוא לאקסל
       display/                    מסך התצוגה לבית הכנסת (Display.jsx + display.css)
       admin/                      ממשק הניהול: AdminApp, AuthPages, CrudTab, ui.jsx, ולשונית לכל נושא
 

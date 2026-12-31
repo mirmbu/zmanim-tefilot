@@ -1,6 +1,5 @@
 """נקודת הכניסה של השרת (מריצים: uvicorn main:app --reload).
-מחברת את כל החלקים: התחברות (auth), ממשק ניהול (admin_api), מסך תצוגה (display),
-ייצוא לאקסל (בקובץ הזה) והגשת תמונות שהועלו."""
+מחברת את כל החלקים: התחברות (auth), ממשק ניהול (admin_api), מסך תצוגה (display),"""
 from urllib.parse import quote
 from dotenv import load_dotenv
 
@@ -20,7 +19,6 @@ from admin_api import MONTHS, UPLOAD_DIR
 from builder import ScheduleError, build_schedule
 from catalog import PRAYERS, ROUND_MINUTES
 from db import Base, engine
-from excel_export import to_xlsx_bytes
 from hebcal_client import HebcalError
 from hebrew import hebrew_year_label
 from datetime import date
@@ -54,60 +52,4 @@ app.mount("/uploads", StaticFiles(directory=UPLOAD_DIR), name="uploads")
 def list_cities():
     """רשימת כל היישובים לבוחר העיר בפרונט: {geonameid, he, en}."""
     return [{"geonameid": c["geonameid"], "he": c.get("he"), "en": c.get("en")} for c in cities.all_cities()]
-
-
-# ---------- ייצוא לאקסל (המסך הראשון) ----------
-XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-
-class PrayerIn(BaseModel):
-    """הגדרת תפילה אחת בבקשת ייצוא לאקסל: סוג, נקודת ייחוס, שם עמודה, דקות לפני/אחרי."""
-    type: str
-    anchor: str
-    name: str = ""
-    before: int = Field(default=0, ge=0, le=720)
-    after: int = Field(default=0, ge=0, le=720)
-
-
-class ExportIn(BaseModel):
-    """גוף בקשת ייצוא לאקסל: יישוב (geonameid), שנה עברית ורשימת תפילות."""
-    geonameid: int
-    hebrew_year: int = Field(ge=5700, le=6000)
-    prayers: list[PrayerIn] = Field(min_length=1)
-
-
-@app.get("/api/options")
-def options():
-    """נתוני עזר למסך הייצוא: השנים הזמינות והתפילות עם נקודות הייחוס (מתוך catalog.py)."""
-    today = date.today()
-    first = today.year + (3761 if today.month >= 9 else 3760)  # שנה עברית נוכחית (בערך)
-    return {
-        "years": [{"value": y, "label": hebrew_year_label(y)} for y in range(first, first + 4)],
-        "prayers": [
-            {"id": p["id"], "name": p["name"], "anchors": [{"id": a["id"], "label": a["label"]} for a in p["anchors"]]}
-            for p in PRAYERS
-        ],
-        "round_minutes": ROUND_MINUTES,
-    }
-
-
-@app.post("/api/export")
-def export(data: ExportIn):
-    """מייצרת את קובץ האקסל (build_schedule + to_xlsx_bytes) ומחזירה אותו להורדה.
-    שגיאת נתונים -> 400, תקלה מול Hebcal -> 502.
-    """
-    try:
-        city, specs, rows = build_schedule(
-            data.geonameid, data.hebrew_year, [p.model_dump() for p in data.prayers], providers.provider
-        )
-    except ScheduleError as e:
-        raise HTTPException(400, str(e))
-    except HebcalError as e:
-        raise HTTPException(502, str(e))
-
-    content = to_xlsx_bytes(city, data.hebrew_year, specs, rows)
-    filename = f"זמני תפילות {hebrew_year_label(data.hebrew_year)} - {city['name']}.xlsx"
-    return Response(
-        content=content,
-        media_type=XLSX,
-        headers={"Content-Disposition": f"attachment; filename*=UTF-8''{quote(filename)}"},
-    )
+    
