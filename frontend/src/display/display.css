@@ -1,6 +1,6 @@
 /* מסך התצוגה (Display.jsx). המסך מצויר על בד קבוע של 1920x1080 שמוגדל לגודל הטלוויזיה (useScale). */
 .stage-wrap { position: fixed; inset: 0; background: #14212f; overflow: hidden; cursor: none; }
-/* הבד עצמו. grid-template-rows קובע את גובה האזורים מלמעלה למטה: כותרת 150 | פס תפילות 140 | אזור מרכזי (גמיש) | שמחות 118. */
+/* הבד עצמו. grid-template-rows קובע את גובה האזורים מלמעלה למטה: כותרת 150 | פס תוספות (כחול) 140 | אזור מרכזי (גמיש) | שמחות 118. */
 /* להגדלת אזור: להגדיל כאן ולהקטין אחר, הסכום חייב להישאר 1080. */
 .stage {
   position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center;
@@ -28,24 +28,25 @@
 .hd-clock { font: 500 72px/1 var(--sans); color: var(--navy); direction: ltr; letter-spacing: 2px; }
 .hd-greg { font: 400 24px var(--sans); color: var(--muted); }
 
-/* ---------- זמני תפילות ---------- */
-.pstrip { gap: 0; background: var(--navy); border-radius: 16px; color: #fff; overflow: hidden; min-height: 0; }
-.pb { flex-direction: column; justify-content: center; padding: 10px 26px; min-width: 0; }
-.pb-main { flex: 1; }
-.pb-next { flex: 0 0 auto; border-inline-start: 1px solid rgba(227, 214, 168, 0.35); background: rgba(255, 255, 255, 0.05); max-width: 46%; }
-.pb-label { font: 500 20px var(--sans); color: var(--gold-soft); margin-bottom: 4px; }
-.pb-groups { display: flex; gap: 34px; align-items: flex-start; min-height: 0; }
-.pb .empty { color: rgba(255, 255, 255, 0.65); }
-.pg { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.pg-name { font: 700 30px var(--serif); color: var(--gold-soft); }
-.pg-times { display: flex; flex-direction: column; flex-wrap: wrap; max-height: 78px; column-gap: 24px; }
-.pg-t { display: flex; align-items: baseline; gap: 8px; line-height: 1.25; }
-.pg-time { font: 700 33px var(--serif); direction: ltr; unicode-bidi: isolate; }
-.pg-label { font: 400 17px var(--sans); color: rgba(255, 255, 255, 0.72); }
-.pb-next .pg-time { font-size: 25px; }
-.pb-next .pg-name { font-size: 22px; }
+/* ---------- פס תוספות בתפילה (כחול, מתחת לכותרת) ---------- */
+/* .ts-label = הכותרת מימין, .ts-view = החלון שהפריטים גוללים בתוכו, .ts-item = תוספת אחת (טקסט + תפילות). */
+/* צבע הפס: background: var(--navy). אם הפריטים רחבים מהחלון הם גוללים לרוחב (AutoScrollX). */
+.tstrip { display: flex; align-items: center; gap: 22px; background: var(--navy); border-radius: 16px; color: #fff; padding: 8px 26px; overflow: hidden; min-height: 0; }
+.tstrip .empty { color: rgba(255, 255, 255, 0.65); white-space: nowrap; }
+.ts-label { flex: 0 0 auto; padding-inline-end: 22px; border-inline-end: 1px solid rgba(227, 214, 168, 0.35); font: 700 26px/1.2 var(--serif); color: var(--gold-soft); }
+.ts-view { flex: 1; min-width: 0; }
+.ts-item { display: flex; flex-direction: column; gap: 8px; padding-inline: 36px; border-inline-end: 1px solid rgba(227, 214, 168, 0.3); }
+.ts-item:first-child { padding-inline-start: 0; }
+.ts-item:last-child { border-inline-end: 0; }
+.ts-text { font: 500 36px/1.2 var(--serif); white-space: nowrap; }
+.ts-chips { display: flex; gap: 6px; }
+.ts-chips span { font: 500 17px var(--sans); color: var(--gold-soft); border: 1px solid rgba(227, 214, 168, 0.55); border-radius: 999px; padding: 1px 13px; }
+/* גלילה אופקית אוטומטית (AutoScrollX ב-Display.jsx): .ax-track = הפס הארוך שזז בתוך החלון. */
+.autoscrollx { overflow: hidden; position: relative; }
+.ax-track { display: flex; align-items: center; width: max-content; will-change: transform; }
 
 /* ---------- אזור מרכזי ---------- */
+/* grid-template-columns = רוחב העמודות מימין לשמאל: [זמני תפילות | הודעות | זמני יום] */
 .main { display: grid; grid-template-columns: 450px 1fr 540px; gap: 18px; min-height: 0; }
 /* כרטיס לבן עם מסגרת עדינה, משותף לכל הפאנלים. .panel-head = כותרת הפאנל. */
 .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 6px 22px rgba(31, 50, 72, 0.06); display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
@@ -88,11 +89,18 @@
 .orn { width: 140px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
-/* תוספות */
-.tp-item { display: flex; padding: 12px 22px; border-bottom: 1px dashed var(--line); }
-.tp-text { font: 500 33px/1.3 var(--serif); color: var(--navy); }
-.tp-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
-.tp-chips span { font: 500 16px var(--sans); color: var(--gold-deep); background: #fbf6e6; border: 1px solid var(--gold-soft); border-radius: 999px; padding: 1px 12px; }
+/* פאנל זמני תפילות (ימין): .pp-label = "היום · יום ..." / "מחר · יום ...", .pp-group = שורה של תפילה אחת, */
+/* .pp-name = שם התפילה, .pp-time = שעה, .pp-tag = תווית המניין. .pp-next = בלוק מחר (קטן יותר). */
+.pp-label { padding: 10px 22px 2px; font: 500 20px var(--sans); color: var(--muted); }
+.pp-next { margin-top: 10px; border-top: 2px solid var(--gold-soft); }
+.pp-group { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 22px; border-bottom: 1px dashed var(--line); }
+.pp-name { font: 700 28px/1.2 var(--serif); color: var(--gold-deep); white-space: nowrap; }
+.pp-times { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 18px; }
+.pp-t { display: inline-flex; align-items: baseline; gap: 6px; line-height: 1.15; }
+.pp-time { font: 700 30px/1.1 var(--serif); color: var(--navy); direction: ltr; unicode-bidi: isolate; }
+.pp-tag { font: 400 15px/1.2 var(--sans); color: var(--muted); }
+.pp-next .pp-time { font-size: 25px; }
+.pp-next .pp-name { font-size: 23px; }
 
 /* שמחות */
 .sb { display: flex; align-items: stretch; gap: 16px; position: relative; }

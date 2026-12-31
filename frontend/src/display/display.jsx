@@ -109,6 +109,57 @@ function AutoScroll({ children, className = "" }) {
   );
 }
 
+// גלילה אופקית אוטומטית: כמו AutoScroll, אבל לרוחב. כשהתוכן רחב מהמסגרת הוא נע לאט הצידה ובחזרה,
+// ואם הוא נכנס במסגרת הוא לא זז. המדידה נעשית מחדש בכל פריים, ולכן היא תמיד מגיעה לסוף האמיתי.
+// התנועה נעשית ב-transform (translateX). בעברית התוכן מתחיל בצד ימין ונחתך בצד שמאל,
+// ולכן כדי לחשוף את הסוף מזיזים אותו ימינה (ערך חיובי).
+// SPEED = פיקסלים לשנייה, PAUSE = המתנה (מילישניות) בכל קצה.
+function AutoScrollX({ children, className = "" }) {
+  const view = useRef(null);
+  const track = useRef(null);
+  useEffect(() => {
+    const v = view.current;
+    const t = track.current;
+    if (!v || !t) return undefined;
+    const SPEED = 45;
+    const PAUSE = 3000;
+    let raf = 0;
+    let last = performance.now();
+    let pos = 0;
+    let dir = 1;
+    let pausedUntil = last + PAUSE;
+    const tick = (now) => {
+      const max = t.scrollWidth - v.clientWidth; // נמדד מחדש בכל פריים
+      if (max <= 2) {
+        pos = 0;
+        dir = 1;
+        pausedUntil = now + PAUSE;
+      } else if (now >= pausedUntil) {
+        const dt = Math.min(now - last, 100) / 1000;
+        pos = Math.min(max, Math.max(0, pos + dir * SPEED * dt));
+        if (pos >= max || pos <= 0) {
+          dir = -dir;
+          pausedUntil = now + PAUSE;
+        }
+      } else {
+        pos = Math.min(pos, max);
+      }
+      t.style.transform = pos > 0 ? `translateX(${pos}px)` : "";
+      last = now;
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, []);
+  return (
+    <div ref={view} className={`autoscrollx ${className}`}>
+      <div ref={track} className="ax-track">
+        {children}
+      </div>
+    </div>
+  );
+}
+
 // הכותרת העליונה: תאריך עברי ואירועי היום (ימין), לוגו (מרכז), שעון ותאריך לועזי (שמאל).
 function Header({ data, now }) {
   const d = data.date;
@@ -130,37 +181,35 @@ function Header({ data, now }) {
   );
 }
 
-// כרטיס של תפילה אחת (שחרית / מנחה / מעריב) עם כל שעות המניינים שלה.
-function PrayerGroup({ g }) {
-  return (
-    <div className="pg">
-      <div className="pg-name">{g.name}</div>
-      <div className="pg-times">
-        {g.times.map((t, i) => (
-          <div className="pg-t" key={i}>
-            <span className="pg-time">{t.time}</span>
-            {t.label && <span className="pg-label">{t.label}</span>}
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-// הפס הכחול של זמני התפילות מתחת לכותרת: הבלוק של היום, ואחרי המנחה גם בלוק של מחר (לפי ההגדרות).
-function PrayerStrip({ prayers }) {
+// פאנל זמני התפילות (ימין): למעלה היום ומתחתיו התפילות של אותו יום (שורה לכל תפילה עם כל המניינים שלה),
+// ומתחתיו בלוק של מחר באותה צורה (מוצג לפי ההגדרה "הצגת זמני מחר": לעולם לא / אחרי המנחה / תמיד).
+// אם יש הרבה מניינים והתוכן ארוך מהמקום, הוא גולל אוטומטית (AutoScroll).
+function PrayerPanel({ prayers }) {
   const blocks = [prayers.today, prayers.tomorrow].filter(Boolean);
   return (
-    <section className="pstrip">
-      {blocks.map((b, i) => (
-        <div className={i === 0 ? "pb pb-main" : "pb pb-next"} key={i}>
-          <div className="pb-label">{b.label}</div>
-          <div className="pb-groups">
+    <section className="panel pp">
+      <div className="panel-head"><span>זמני תפילות</span></div>
+      <AutoScroll className="pp-body">
+        {blocks.map((b, i) => (
+          <div className={i === 0 ? "pp-block" : "pp-block pp-next"} key={i}>
+            <div className="pp-label">{b.label}</div>
             {b.groups.length === 0 && <div className="empty">לא הוגדרו זמני תפילות ליום זה</div>}
-            {b.groups.map((g) => <PrayerGroup g={g} key={g.kind + g.name} />)}
+            {b.groups.map((g) => (
+              <div className="pp-group" key={g.kind + g.name}>
+                <div className="pp-name">{g.name}</div>
+                <div className="pp-times">
+                  {g.times.map((t, j) => (
+                    <span className="pp-t" key={j}>
+                      {t.label && <span className="pp-tag">{t.label}</span>}
+                      <span className="pp-time">{t.time}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
-        </div>
-      ))}
+        ))}
+      </AutoScroll>
     </section>
   );
 }
@@ -206,22 +255,23 @@ function ZmanimPanel({ zmanim, errors }) {
   );
 }
 
-// פאנל התוספות בתפילה (שמאל): הטקסט של כל תוספת ובאילו תפילות היא נאמרת.
-function TosafotPanel({ items }) {
+// פס התוספות בתפילה (הפס הכחול העליון, מתחת לכותרת): כל תוספת היא פריט עם הטקסט שלה,
+// ומתחתיו באילו תפילות היא נאמרת. הפריטים בשורה אחת, ואם הם רחבים מהמסך הם גוללים לרוחב (AutoScrollX).
+function TosafotStrip({ items }) {
   return (
-    <section className="panel tp">
-      <div className="panel-head"><span>תוספות בתפילה</span></div>
-      <AutoScroll className="tp-body">
-        {items.length === 0 && <div className="empty pad">אין תוספות מיוחדות להיום</div>}
+    <section className="tstrip">
+      <div className="ts-label">תוספות<br />בתפילה</div>
+      <AutoScrollX className="ts-view">
+        {items.length === 0 && <div className="empty">אין תוספות מיוחדות להיום</div>}
         {items.map((t, i) => (
-          <div className="tp-item" key={i}>
-            <div className="tp-text">{t.text}</div>
+          <div className="ts-item" key={i}>
+            <div className="ts-text">{t.text}</div>
             {t.prayers.length > 0 && (
-              <div className="tp-chips">{t.prayers.map((p) => <span key={p}>{p}</span>)}</div>
+              <div className="ts-chips">{t.prayers.map((p) => <span key={p}>{p}</span>)}</div>
             )}
           </div>
         ))}
-      </AutoScroll>
+      </AutoScrollX>
     </section>
   );
 }
@@ -315,7 +365,7 @@ function SimchasBar({ items }) {
   );
 }
 
-// הרכיב הראשי של המסך. סדר האזורים: כותרת, פס תפילות, אזור מרכזי (זמני יום | הודעות | תוספות), שמחות.
+// הרכיב הראשי של המסך. סדר האזורים: כותרת, פס תוספות (כחול), אזור מרכזי (מימין לשמאל: זמני תפילות | הודעות | זמני יום), שמחות.
 // לשינוי סדר או הוספת אזור: לערוך את ה-return ואת ה-grid ב-display.css (.stage ו-.main).
 export default function Display() {
   const scale = useScale();
@@ -332,9 +382,9 @@ export default function Display() {
         ) : (
           <>
             <Header data={data} now={now} />
-            <PrayerStrip prayers={data.prayers} />
+            <TosafotStrip items={data.tosafot} />
             <div className="main">
-              <TosafotPanel items={data.tosafot} /> 
+              <PrayerPanel prayers={data.prayers} />
               <Announcements
                 items={data.announcements}
                 mode={data.announcement_mode}
