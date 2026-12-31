@@ -20,16 +20,19 @@ import "./theme.css";
 import ExportPage from "./export/ExportPage.jsx";
 import Display from "./display/display.jsx";
 import AdminApp from "./admin/AdminApp.jsx";
+import LandingPage from "./landing/landingPage.jsx";
+
 
 // נקודת הכניסה של הפרונט. שלושה מסכים לפי הכתובת:
-//   /         -> ייצוא לאקסל (export/ExportPage.jsx)
+//   /         -> מסך כניסה (landing/LandingPage.jsx)
+//   /export   -> ייצוא לאקסל (export/ExportPage.jsx)
 //   /display  -> מסך התצוגה לבית הכנסת (display/Display.jsx)
 //   /admin/*  -> ממשק ניהול לגבאים (admin/AdminApp.jsx)
 // להוספת מסך חדש: ליצור רכיב ולהוסיף כאן <Route>.
 createRoot(document.getElementById("root")).render(
   <BrowserRouter>
     <Routes>
-      <Route path="/" element={<AdminApp />} />
+      <Route path="/" element={<LandingPage />} />
       <Route path="/admin/*" element={<AdminApp />} />
       <Route path="/display" element={<Display />} />
       <Route path="/export" element={<ExportPage />} />

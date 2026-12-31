@@ -1,0 +1,15 @@
+body { margin: 0; }
+.landing { min-height: 100px; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 24px; background: radial-gradient(circle at 50% -10%, #fffdf6, var(--cream)); direction: rtl; }
+.landing-logo { width: 100%; max-width: 340px; height: auto; max-height: 250px; object-fit: contain; mix-blend-mode: multiply; margin-bottom: 28px; }
+.landing-title { margin: 0 0 14px; font: 700 36px var(--serif); color: var(--navy); }
+.landing-details { margin: 0 0 32px; font: 500 19px var(--sans); color: var(--muted); }
+.landing-btn { background: var(--navy); color: #fff; border: 1px solid transparent; border-radius: 12px; padding: 13px 36px; font: 600 17px var(--sans); cursor: pointer; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; box-shadow: 0 5px 16px rgba(31, 50, 72, 0.12); }
+.landing-btn:hover { background: var(--navy-2); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(31, 50, 72, 0.18); }
+.landing-btn:active { transform: translateY(0); }
+
+/* התאמה למסכים קטנים */
+@media (max-width: 600px) {
+    .landing-logo { max-width: 260px; max-height: 190px; }
+    .landing-title { font-size: 29px; }
+    .landing-details { font-size: 16px; line-height: 1.6; }
+}

@@ -27,7 +27,6 @@ from datetime import date
 
 load_dotenv()
 
-XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 
 # יוצר את הטבלאות במסד הנתונים אם עדיין לא קיימות (לא משנה טבלאות קיימות).
 Base.metadata.create_all(engine)
@@ -58,6 +57,8 @@ def list_cities():
 
 
 # ---------- ייצוא לאקסל (המסך הראשון) ----------
+XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
 class PrayerIn(BaseModel):
     """הגדרת תפילה אחת בבקשת ייצוא לאקסל: סוג, נקודת ייחוס, שם עמודה, דקות לפני/אחרי."""
     type: str
